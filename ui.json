@@ -1,4 +1,4 @@
 {
   "openidea.projectTree.options": "{\"showUnityMeta\":false,\"showUnityGenerated\":false,\"showHidden\":false,\"showExcluded\":true,\"compact\":true,\"foldersFirst\":true,\"sortBy\":\"type\",\"autoscrollFromSource\":false,\"autoscrollToSource\":false,\"singleClickOpen\":false,\"singleClickExpand\":false,\"previewTab\":false,\"showMembers\":true,\"showRootPaths\":true}",
-  "openidea.vcs.diffOptions": "{\"mode\":\"unified\",\"ignore\":\"none\",\"highlight\":\"words\",\"collapse\":true,\"syncScroll\":true,\"alignChanges\":false,\"softWrap\":null}"
+  "openidea.vcs.diffOptions": "{\"mode\":\"split\",\"ignore\":\"none\",\"highlight\":\"words\",\"collapse\":true,\"syncScroll\":true,\"alignChanges\":false,\"softWrap\":null}"
 }

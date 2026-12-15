@@ -1,10 +1,10 @@
 {
   "appearance": {
-    "accent": "#955ae0",
+    "accent": "#3871e1",
     "compactMode": true,
     "contrastScrollbars": true,
     "differentToolWindowBackground": false,
-    "fileIconTheme": "openidea.material-icons/material",
+    "fileIconTheme": "mrboombastic.atom-material-icons/atom-material",
     "fileIconThemeOptions": {
       "mrboombastic.atom-material-icons/atom-material": {
         "choices": {},
