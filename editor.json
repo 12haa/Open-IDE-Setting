@@ -1,0 +1,38 @@
+{
+  "actionsOnSave": {
+    "cleanup": true,
+    "optimizeImports": true
+  },
+  "editor": {
+    "appearance": {
+      "blockCaret": false,
+      "caretBlinkPeriod": 300,
+      "caretMovementStyle": "gliding",
+      "distractionFreeWidth": 170,
+      "indentGuides": true,
+      "rainbowIndentGuides": false,
+      "renderDocComments": true,
+      "smoothCaretBlinking": true,
+      "smoothCaretMovement": true
+    },
+    "autoImport": {
+      "optimizeOnTheFly": true
+    },
+    "colorScheme": "plugin-scheme:ffgenius.one-dark-pro-theme/one-dark-pro-mix",
+    "completion": {
+      "insertOnSpecialKeys": true,
+      "showDocumentation": true,
+      "sortAlphabetically": true
+    },
+    "fontFamily": "JetBrains Mono",
+    "formatOnSave": true,
+    "tabs": {
+      "markModified": true,
+      "multipleRows": true,
+      "oneRowOverflow": "scroll",
+      "openAtEnd": true,
+      "placement": "top",
+      "sortAlphabetically": true
+    }
+  }
+}

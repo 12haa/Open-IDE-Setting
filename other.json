@@ -1,0 +1,24 @@
+{
+  "files": {
+    "localHistoryDays": 50
+  },
+  "notifications": {
+    "groups": {
+      "distractionFree": {
+        "display": "sticky",
+        "log": true
+      },
+      "updates": {
+        "display": "none",
+        "log": true
+      }
+    }
+  },
+  "terminal": {
+    "copyOnSelection": true,
+    "escapeToEditor": false,
+    "rightClickPaste": true,
+    "tabName": "Terminal",
+    "useEditorFont": false
+  }
+}

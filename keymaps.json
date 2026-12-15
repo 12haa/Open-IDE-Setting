@@ -1,0 +1,21 @@
+{
+  "keymap": "vscode-windows",
+  "keymapOverrides": {
+    "agents.sendToAgent": [
+      "Ctrl+Alt+S"
+    ],
+    "terminal.splitAndMoveRight": [
+      "Ctrl+Shift+5"
+    ],
+    "toolwindow.agents": [
+      "Ctrl+9"
+    ],
+    "toolwindow.debug": [],
+    "vcs.log.changes.diffPreview": [
+      "Ctrl+Shift+D"
+    ],
+    "window.nextTab": [
+      "Ctrl+Shift+Up"
+    ]
+  }
+}

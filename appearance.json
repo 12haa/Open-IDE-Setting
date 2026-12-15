@@ -1,0 +1,56 @@
+{
+  "appearance": {
+    "accent": "#955ae0",
+    "compactMode": true,
+    "contrastScrollbars": true,
+    "differentToolWindowBackground": false,
+    "fileIconTheme": "openidea.material-icons/material",
+    "fileIconThemeOptions": {
+      "mrboombastic.atom-material-icons/atom-material": {
+        "choices": {},
+        "groups": {},
+        "hideFiles": false,
+        "hideFolders": false,
+        "hidePsiIcons": false,
+        "hideUiIcons": false,
+        "hollowFolders": true
+      },
+      "song-cc-rock.extra-icons/extra-icons": {
+        "choices": {},
+        "groups": {},
+        "hideFiles": false,
+        "hideFolders": false,
+        "hidePsiIcons": false,
+        "hideUiIcons": false,
+        "hollowFolders": false,
+        "iconSize": 16
+      }
+    },
+    "fullPathInTitle": true,
+    "ideAntialiasing": "greyscale",
+    "mainMenuStyle": "hamburger",
+    "mainToolbar": {
+      "hidden": [
+        "vcs.branch"
+      ],
+      "left": [
+        "action:navigate.searchEverywhere",
+        "project"
+      ],
+      "right": [
+        "build.project",
+        "run.widget"
+      ]
+    },
+    "navigationBar": "top",
+    "redGreenVision": true,
+    "showToolWindowNames": true,
+    "smallTreeIndents": true,
+    "theme": "plugin:myrqv0x.tokyo-night/tokyo-night",
+    "uiFontFamily": "Calibri",
+    "uiFontSize": 14,
+    "useCustomFont": true,
+    "widescreenToolWindows": true,
+    "zoom": 110
+  }
+}
