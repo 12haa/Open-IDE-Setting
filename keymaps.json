@@ -4,6 +4,9 @@
     "agents.sendToAgent": [
       "Ctrl+Alt+S"
     ],
+    "terminal.moveToToolWindow": [
+      "Ctrl+Shift+Up"
+    ],
     "terminal.splitAndMoveRight": [
       "Ctrl+Shift+5"
     ],
@@ -13,9 +16,6 @@
     "toolwindow.debug": [],
     "vcs.log.changes.diffPreview": [
       "Ctrl+Shift+D"
-    ],
-    "window.nextTab": [
-      "Ctrl+Shift+Up"
     ]
   }
 }
