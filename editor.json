@@ -20,7 +20,7 @@
     "autoImport": {
       "optimizeOnTheFly": true
     },
-    "colorScheme": "plugin-scheme:ffgenius.one-dark-pro-theme/one-dark-pro",
+    "colorScheme": "plugin-scheme:ffgenius.one-dark-pro-theme/one-dark-pro-mix",
     "completion": {
       "insertOnSpecialKeys": true,
       "showDocumentation": true,

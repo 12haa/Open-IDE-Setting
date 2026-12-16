@@ -46,7 +46,7 @@
     "redGreenVision": true,
     "showToolWindowNames": true,
     "smallTreeIndents": true,
-    "theme": "plugin:gavinin.openidea-rainbow-code/rainbow-code-dark",
+    "theme": "plugin:myrrr.atom-one-themes/atom-one-dark",
     "uiFontFamily": "Calibri",
     "uiFontSize": 14,
     "useCustomFont": true,
