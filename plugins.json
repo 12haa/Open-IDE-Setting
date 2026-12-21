@@ -20,6 +20,7 @@
   "ef4c5bf5-545a-456c-b872-60d4640927d2": {
     "boenkkk.monokai-flat-fancy": "Monokai Flat Fancy Theme",
     "d2a8k3u.carrot": "Carrot Theme",
+    "dengliu.excalidraw": "Excalidraw",
     "depishev.ai-completion": "AI Code Completion",
     "espen7.smart-align": "Smart Align",
     "ffgenius.one-dark-pro-theme": "One Dark Pro",
@@ -29,8 +30,10 @@
     "huanglininn.nebula-aura": "Nebula Aura Theme",
     "hwajin.rainbow-things": "Rainbow Things",
     "iysaa.nyan-progress-studio": "Nyan Progress Studio",
+    "jaw52.catppuccin-icons": "Catppuccin Icons",
     "jaw52.catppuccin-theme": "Catppuccin Theme",
     "journeybyte.dracula-theme": "Dracula Theme",
+    "journeybyte.material-icon-theme": "Material Icon Theme",
     "lanfunoe.dark-plus": "VSCode Theme",
     "litexplorer.restful-toolkit": "Restful Toolkit",
     "longafter.islands-darcula": "Islands Darcula",
@@ -47,6 +50,8 @@
     "shamork.openidea-vs-theme": "Visual Studio Themes",
     "song-cc-rock.extra-icons": "Extra Icons",
     "wildcatdownstairs.minimap": "Minimap",
-    "xxkatt.turbo-console-log": "Turbo Console Log"
+    "xcode-dark.theme": "Xcode Dark Theme",
+    "xxkatt.turbo-console-log": "Turbo Console Log",
+    "yuhanggit.one-dark": "One Dark for OpenIDEA"
   }
 }
