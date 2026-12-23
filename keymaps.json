@@ -4,6 +4,13 @@
     "agents.sendToAgent": [
       "Ctrl+Alt+S"
     ],
+    "build.buildProject": [],
+    "project.newFile": [
+      "Ctrl+Shift+N"
+    ],
+    "project.newFolder": [
+      "Ctrl+Shift+B"
+    ],
     "terminal.splitAndMoveRight": [
       "Ctrl+Shift+5"
     ],
