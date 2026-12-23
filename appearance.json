@@ -43,6 +43,9 @@
       ]
     },
     "navigationBar": "top",
+    "presentationAssistant": {
+      "enabled": false
+    },
     "redGreenVision": true,
     "showToolWindowNames": true,
     "smallTreeIndents": true,
