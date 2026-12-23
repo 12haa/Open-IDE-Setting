@@ -4,18 +4,18 @@
     "agents.sendToAgent": [
       "Ctrl+Alt+S"
     ],
-    "localHistory.recentChanges": [
-      "Ctrl+Shift+D"
-    ],
-    "terminal.moveToToolWindow": [
-      "Ctrl+Shift+Up"
-    ],
     "terminal.splitAndMoveRight": [
       "Ctrl+Shift+5"
     ],
     "toolwindow.agents": [
       "Ctrl+9"
     ],
-    "toolwindow.debug": []
+    "toolwindow.debug": [],
+    "vcs.log.changes.diffPreview": [
+      "Ctrl+Shift+D"
+    ],
+    "window.nextTab": [
+      "Ctrl+Shift+Up"
+    ]
   }
 }

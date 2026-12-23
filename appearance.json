@@ -1,10 +1,10 @@
 {
   "appearance": {
-    "accent": "#3871e1",
+    "accent": "#955ae0",
     "compactMode": true,
     "contrastScrollbars": true,
     "differentToolWindowBackground": false,
-    "fileIconTheme": "mrboombastic.atom-material-icons/atom-material",
+    "fileIconTheme": "openidea.material-icons/material",
     "fileIconThemeOptions": {
       "mrboombastic.atom-material-icons/atom-material": {
         "choices": {},
@@ -46,7 +46,7 @@
     "redGreenVision": true,
     "showToolWindowNames": true,
     "smallTreeIndents": true,
-    "theme": "plugin:myrrr.atom-one-themes/atom-one-dark",
+    "theme": "plugin:myrqv0x.tokyo-night/tokyo-night",
     "uiFontFamily": "Calibri",
     "uiFontSize": 14,
     "useCustomFont": true,

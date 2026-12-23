@@ -10,9 +10,7 @@
       "caretMovementStyle": "gliding",
       "distractionFreeWidth": 170,
       "indentGuides": true,
-      "methodSeparators": true,
-      "rainbowIndentGuides": true,
-      "rainbowIndentGuidesFill": false,
+      "rainbowIndentGuides": false,
       "renderDocComments": true,
       "smoothCaretBlinking": true,
       "smoothCaretMovement": true
@@ -28,7 +26,6 @@
     },
     "fontFamily": "JetBrains Mono",
     "formatOnSave": true,
-    "showWhitespace": false,
     "tabs": {
       "markModified": true,
       "multipleRows": true,
