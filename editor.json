@@ -27,7 +27,7 @@
     "codeStyle": {
       "detectIndents": true
     },
-    "colorScheme": "plugin-scheme:ffgenius.one-dark-pro-theme/one-dark-pro-mix",
+    "colorScheme": "theme-default",
     "completion": {
       "insertOnSpecialKeys": true,
       "showDocumentation": true,
