@@ -33,6 +33,9 @@
       "showDocumentation": true,
       "sortAlphabetically": true
     },
+    "folding": {
+      "outlineVisibility": "always"
+    },
     "fontFamily": "JetBrains Mono",
     "formatOnSave": true,
     "showWhitespace": false,
