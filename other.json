@@ -8,6 +8,10 @@
         "display": "sticky",
         "log": true
       },
+      "system": {
+        "display": "none",
+        "log": true
+      },
       "updates": {
         "display": "none",
         "log": true
