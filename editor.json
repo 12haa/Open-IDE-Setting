@@ -38,6 +38,7 @@
       "oneRowOverflow": "scroll",
       "openAtEnd": true,
       "placement": "top",
+      "previewTab": true,
       "sortAlphabetically": true
     }
   }
