@@ -20,6 +20,10 @@
     "autoImport": {
       "optimizeOnTheFly": true
     },
+    "codeEditing": {
+      "highlightBraces": true,
+      "highlightUsages": true
+    },
     "codeStyle": {
       "detectIndents": true
     },
