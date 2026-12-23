@@ -10,6 +10,8 @@
       "caretMovementStyle": "gliding",
       "distractionFreeWidth": 170,
       "indentGuides": true,
+      "intentionBulb": true,
+      "lineNumberMode": "absolute",
       "rainbowIndentGuides": false,
       "renderDocComments": true,
       "smoothCaretBlinking": true,
@@ -17,6 +19,9 @@
     },
     "autoImport": {
       "optimizeOnTheFly": true
+    },
+    "codeStyle": {
+      "detectIndents": true
     },
     "colorScheme": "plugin-scheme:ffgenius.one-dark-pro-theme/one-dark-pro-mix",
     "completion": {
@@ -26,6 +31,7 @@
     },
     "fontFamily": "JetBrains Mono",
     "formatOnSave": true,
+    "showWhitespace": false,
     "tabs": {
       "markModified": true,
       "multipleRows": true,
