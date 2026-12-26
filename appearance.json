@@ -8,15 +8,18 @@
     "fileIconThemeOptions": {
       "mrboombastic.atom-material-icons/atom-material": {
         "choices": {},
+        "fileIconsForCode": false,
         "groups": {},
         "hideFiles": false,
         "hideFolders": false,
         "hidePsiIcons": false,
         "hideUiIcons": false,
-        "hollowFolders": true
+        "hollowFolders": true,
+        "monochrome": "#546E7A"
       },
       "song-cc-rock.extra-icons/extra-icons": {
         "choices": {},
+        "fileIconsForCode": false,
         "groups": {},
         "hideFiles": false,
         "hideFolders": false,
