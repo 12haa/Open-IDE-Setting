@@ -4,8 +4,18 @@
     "compactMode": true,
     "contrastScrollbars": true,
     "differentToolWindowBackground": true,
-    "fileIconTheme": "openidea.material-icons/material",
+    "fileIconTheme": "lwf.oi-symbols-icons/symbols",
     "fileIconThemeOptions": {
+      "journeybyte.material-icon-theme/material": {
+        "choices": {},
+        "fileIconsForCode": false,
+        "groups": {},
+        "hideFiles": false,
+        "hideFolders": false,
+        "hidePsiIcons": false,
+        "hideUiIcons": false,
+        "hollowFolders": true
+      },
       "mrboombastic.atom-material-icons/atom-material": {
         "choices": {},
         "fileIconsForCode": false,
