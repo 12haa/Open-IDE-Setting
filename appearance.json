@@ -3,7 +3,7 @@
     "accent": "#955ae0",
     "compactMode": true,
     "contrastScrollbars": true,
-    "differentToolWindowBackground": false,
+    "differentToolWindowBackground": true,
     "fileIconTheme": "openidea.material-icons/material",
     "fileIconThemeOptions": {
       "mrboombastic.atom-material-icons/atom-material": {
@@ -52,10 +52,10 @@
     "redGreenVision": true,
     "showToolWindowNames": true,
     "smallTreeIndents": true,
-    "theme": "plugin:fforfachriza.github-theme/github-dark-colorblind",
-    "uiFontFamily": "Calibri",
+    "theme": "plugin:deussixik.material-theme/material-deep-ocean",
+    "uiFontFamily": "Inter",
     "uiFontSize": 14,
-    "useCustomFont": false,
+    "useCustomFont": true,
     "widescreenToolWindows": true,
     "zoom": 110
   }
