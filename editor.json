@@ -28,7 +28,7 @@
     "codeStyle": {
       "detectIndents": true
     },
-    "colorScheme": "theme-default",
+    "colorScheme": "plugin-scheme:shamork.openidea-vs-theme/vs-2026-dark",
     "completion": {
       "insertOnSpecialKeys": true,
       "showDocumentation": true,

@@ -55,7 +55,7 @@
     "theme": "plugin:myrqv0x.tokyo-night/tokyo-night",
     "uiFontFamily": "Calibri",
     "uiFontSize": 14,
-    "useCustomFont": true,
+    "useCustomFont": false,
     "widescreenToolWindows": true,
     "zoom": 110
   }
