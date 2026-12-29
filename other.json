@@ -1,6 +1,13 @@
 {
   "files": {
-    "localHistoryDays": 50
+    "autoSave": true,
+    "ensureFinalNewline": true,
+    "localHistoryDays": 50,
+    "trimTrailingWhitespace": true
+  },
+  "general": {
+    "idleSeconds": 1,
+    "saveOnIdle": true
   },
   "notifications": {
     "groups": {
@@ -20,7 +27,10 @@
   },
   "terminal": {
     "copyOnSelection": true,
+    "cursorBlink": true,
     "escapeToEditor": false,
+    "fontFamily": "EnvyCodeR Nerd Font Mono",
+    "fontSize": 15,
     "rightClickPaste": true,
     "tabName": "Terminal",
     "useEditorFont": false
