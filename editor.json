@@ -37,7 +37,7 @@
       "tabSize": 16,
       "useTab": false
     },
-    "colorScheme": "theme-default",
+    "colorScheme": "plugin-scheme:shamork.openidea-vs-theme/vs-2026-dark",
     "completion": {
       "autoPopup": true,
       "insertOnSpecialKeys": true,
